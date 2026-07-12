@@ -30,8 +30,8 @@
 
 **Team Vibe**
 
-Neeraj Gahlout
-Aryan Singh Thapa
+- Neeraj Gahlout
+- Aryan Singh Thapa
 
 Developed for the Trinity College Engineering Hackathon.
 
