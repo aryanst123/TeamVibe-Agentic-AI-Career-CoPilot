@@ -1,0 +1,65 @@
+.interview-page{min-height:100vh;color:#19243d;background:radial-gradient(circle at 85% 0,#e8efff 0,transparent 29%),#f7f8fb}.interview-topbar{height:68px;padding:0 5.5%;display:flex;align-items:center;justify-content:space-between;background:#ffffffb5;backdrop-filter:blur(18px);border-bottom:1px solid #e8ecf3}.interview-back{color:#68758c;text-decoration:none;font-size:12px;display:flex;align-items:center;gap:7px}.interview-brand{position:absolute;left:50%;transform:translateX(-50%);font-size:17px;font-weight:800;display:flex;gap:8px;align-items:center}.interview-brand i{width:27px;height:27px;border-radius:9px;display:grid;place-items:center;background:linear-gradient(135deg,#4d75e7,#7f4ce2);color:#fff}.interview-profile{display:flex;gap:12px;align-items:center}.interview-profile button{width:32px;height:32px;display:grid;place-items:center;color:#58667d;background:#fff;border:1px solid #e3e8f0;border-radius:8px}.interview-profile span{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#e8e4ff;color:#664bc9;font-size:11px;font-weight:800}.interview-main{width:min(1110px,90%);margin:0 auto;padding:45px 0 56px}.interview-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px}.live-pill{color:#6675a7;font-size:10px;font-weight:800;letter-spacing:.7px;display:flex;align-items:center;gap:6px}.live-pill i{width:6px;height:6px;border-radius:50%;background:#ec655d;box-shadow:0 0 0 3px #ec655d20}.interview-heading h1{font-size:27px;letter-spacing:-1px;margin:7px 0 4px}.interview-heading p{margin:0;color:#8792a5;font-size:13px}.session-menu{border:1px solid #e2e7ef;background:#fff;border-radius:8px;padding:9px 11px;color:#68758a;font-size:11px;display:flex;align-items:center;gap:7px}.interview-layout{display:grid;grid-template-columns:1.55fr .8fr;gap:18px}.voice-stage,.interview-feedback{border:1px solid #e5eaf2;border-radius:17px;background:#fff;box-shadow:0 17px 45px #52678912}.voice-stage{padding:22px}.question-card{padding:17px 19px;border-radius:13px;background:linear-gradient(135deg,#eef3ff,#f7f2ff);border:1px solid #e3e8fb}.question-meta{display:flex;justify-content:space-between;align-items:center}.question-meta span{font-size:11px;font-weight:800;color:#5c6fba;display:flex;gap:6px;align-items:center}.question-meta small{font-size:10px;color:#929db0}.question-card h2{font-size:20px;line-height:1.38;letter-spacing:-.6px;margin:13px 0 8px}.question-card p{font-size:12px;line-height:1.6;color:#77849b;margin:0}.recording-zone{text-align:center;padding:25px 0 18px}.mic-orbit{height:100px;width:100px;position:relative;margin:0 auto;display:grid;place-items:center}.mic-orbit button{position:relative;z-index:2;width:70px;height:70px;border:0;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:#fff;background:linear-gradient(140deg,#5c72e8,#8858d4);box-shadow:0 14px 26px #6958da48}.mic-ripple{position:absolute;border-radius:50%;border:1px solid #7c8be848;inset:5px}.mic-orbit.active .r1{animation:micpulse 2s ease-out infinite}.mic-orbit.active .r2{animation:micpulse 2s ease-out .8s infinite}.recording-status{display:flex;justify-content:center;align-items:center;gap:9px;font-size:11px;color:#7b8799}.recording-status>span{display:flex;align-items:center;gap:5px}.record-dot:before{content:"";width:6px;height:6px;border-radius:50%;background:#ed615e}.recording-status b{font-variant-numeric:tabular-nums;color:#33405b}.voice-wave{height:72px;display:flex;align-items:center;justify-content:center;gap:4px;margin:4px auto 0}.voice-wave i{display:block;width:3px;border-radius:9px;background:linear-gradient(#6d82ed,#be77d6)}.voice-hint{font-size:11px;color:#99a3b3;margin:6px 0 0}.transcript-card{border-top:1px solid #edf0f5;padding-top:17px}.transcript-head{display:flex;justify-content:space-between;align-items:center}.transcript-head h3{font-size:13px;margin:0 0 3px}.transcript-head span{font-size:10px;color:#94a0b1}.transcript-head button{border:1px solid #e1e6ee;border-radius:7px;padding:7px 8px;background:white;color:#60718e;font-size:10px;font-weight:700;display:flex;gap:5px;align-items:center}.transcript-lines{margin-top:14px;display:grid;gap:10px}.transcript-lines p{margin:0;display:grid;grid-template-columns:34px 1fr;gap:7px;color:#69768c;font-size:11px;line-height:1.55}.transcript-lines time{color:#8996c0;font-variant-numeric:tabular-nums}.interview-feedback{padding:18px}.feedback-title{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:800}.feedback-title>div{display:flex;gap:7px;align-items:center}.feedback-title svg{color:#6f70df}.feedback-title>span{font-size:9px;color:#3d9a70;background:#eaf8f0;padding:4px 6px;border-radius:5px;text-transform:uppercase}.feedback-score{display:flex;align-items:center;gap:12px;padding:17px 0;border-bottom:1px solid #edf0f5}.confidence-ring{width:55px;height:55px;border-radius:50%;background:conic-gradient(#6a6fe1 84%,#e8ebf9 0);display:grid;place-items:center;position:relative}.confidence-ring:after{content:"";width:43px;height:43px;border-radius:50%;background:#fff;position:absolute}.confidence-ring span{position:relative;z-index:1;font-size:15px;font-weight:800}.feedback-score strong{font-size:12px}.feedback-score p{font-size:10px;color:#8a95a6;margin:4px 0 0}.feedback-tip{display:flex;gap:8px;padding:12px 0;border-bottom:1px solid #edf0f5;color:#509774}.feedback-tip svg{flex:none;margin-top:1px}.feedback-tip p{color:#67758b;font-size:10px;line-height:1.55;margin:0}.feedback-tip p strong{color:#397d5d}.feedback-tip.warm{color:#d58c32}.star-card{margin-top:15px;padding:12px;border:1px solid #e4e8f2;background:#f9fbff;border-radius:10px}.star-title{display:flex;justify-content:space-between;font-size:11px}.star-title span{font-size:9px;color:#5b75c7}.star-steps{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:10px}.star-steps div{display:flex;align-items:center;gap:5px;font-size:9px;color:#748198}.star-steps b{width:17px;height:17px;border-radius:5px;background:#e7ecfe;color:#5268c9;display:grid;place-items:center}.star-steps svg{color:#42a06e;margin-left:auto}.analytics-strip{margin-top:18px;display:grid;grid-template-columns:1.2fr repeat(3,1fr) .85fr;align-items:stretch;border:1px solid #e5e9f1;background:#ffffffc2;border-radius:13px;overflow:hidden}.analytics-intro,.analytic,.analytics-action{padding:15px;border-right:1px solid #e9edf3}.analytics-intro{display:flex;align-items:center;gap:9px;color:#6074d2}.analytics-intro strong{display:block;font-size:11px;color:#394760}.analytics-intro span{font-size:9px;color:#9aa4b4}.analytic span,.analytic i{display:block;font-size:9px;color:#939eaf;font-style:normal}.analytic strong{font-size:16px;display:block;margin:4px 0 3px}.analytic small{font-size:9px;font-weight:500}.analytic i.good{color:#4b9b73}.analytics-action{border:0;display:grid;place-items:center}.analytics-action button{background:#2e3b57;color:white;border:0;border-radius:7px;padding:9px 10px;font-size:10px;display:flex;gap:6px;align-items:center}@keyframes micpulse{0%{transform:scale(.75);opacity:.8}100%{transform:scale(1.45);opacity:0}}@media(max-width:850px){.interview-layout{grid-template-columns:1fr}.interview-feedback{display:grid;grid-template-columns:1fr 1fr;gap:15px}.feedback-title,.feedback-score{grid-column:span 2}.analytics-strip{grid-template-columns:repeat(2,1fr)}.analytics-intro{grid-column:span 2}.analytics-action{border-top:1px solid #e9edf3}}@media(max-width:560px){.interview-main{width:92%;padding-top:30px}.interview-heading{align-items:flex-start}.session-menu{font-size:0;padding:9px}.session-menu svg{width:16px}.interview-heading h1{font-size:23px}.question-card h2{font-size:17px}.interview-feedback{display:block}.feedback-title{margin-bottom:14px}.feedback-score{padding-top:0}.analytics-strip{grid-template-columns:1fr 1fr}.analytics-intro{grid-column:span 2}.analytic:nth-child(4){border-top:1px solid #e9edf3}.interview-brand{position:static;transform:none}.interview-back{font-size:0}.interview-back svg{width:19px;height:19px}}
+/* ===========================
+   DARK MODE
+=========================== */
+
+.dark .voice-stage,
+.dark .interview-feedback{
+    background:#111827;
+    border-color:#273244;
+    box-shadow:none;
+}
+
+.dark .question-card{
+    background:#182338;
+    border-color:#273244;
+}
+
+.dark .question-card h2,
+.dark .transcript-head h3,
+.dark .feedback-title,
+.dark .feedback-score strong{
+    color:#f8fafc;
+}
+
+.dark .question-card p,
+.dark .transcript-lines p,
+.dark .feedback-score p,
+.dark .voice-hint,
+.dark .transcript-head span{
+    color:#94a3b8;
+}
+
+.dark .transcript-card{
+    border-top:1px solid #273244;
+}
+
+.dark .transcript-head button{
+    background:#1f2937;
+    border-color:#334155;
+    color:#f8fafc;
+}
+
+.dark .star-card{
+    background:#182338;
+    border-color:#273244;
+}
+
+.dark .analytics-strip{
+    background:#111827;
+    border-color:#273244;
+}
+
+.dark .analytics-intro,
+.dark .analytic,
+.dark .analytics-action{
+    border-color:#273244;
+}
+
+.dark .analytics-action button{
+    background:#2563eb;
+}
+
+.dark .confidence-ring:after{
+    background:#111827;
+}

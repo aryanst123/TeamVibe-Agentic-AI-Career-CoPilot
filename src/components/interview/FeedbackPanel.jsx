@@ -1,0 +1,5 @@
+import { Check, CircleAlert, Sparkles } from "lucide-react";
+
+export default function FeedbackPanel() {
+  return <aside className="interview-feedback"><div className="feedback-title"><div><Sparkles size={15}/> AI coaching feedback</div><span>Live</span></div><div className="feedback-score"><div className="confidence-ring"><span>84</span></div><div><strong>Strong delivery</strong><p>Clear and measured pace</p></div></div><div className="feedback-tip"><Check size={15}/><p><strong>Nice structure.</strong> You set the context before explaining the action you took.</p></div><div className="feedback-tip warm"><CircleAlert size={15}/><p>Try adding a measurable outcome to make your impact more specific.</p></div><div className="star-card"><div className="star-title"><strong>STAR evaluation</strong><span>4 / 4 covered</span></div><div className="star-steps">{[["S", "Situation"], ["T", "Task"], ["A", "Action"], ["R", "Result"]].map(([letter, label]) => <div key={letter}><b>{letter}</b><span>{label}</span><Check size={12}/></div>)}</div></div></aside>;
+}
