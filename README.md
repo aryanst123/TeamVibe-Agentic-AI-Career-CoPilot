@@ -1,10 +1,37 @@
 # 🎓 Agentic AI Career Co-Pilot
 
+## 📸 Preview
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+---
+
+### Project Blueprint
+
+![Blueprint](screenshots/blueprint.png)
+
+---
+
+### Mock Interview
+
+![Interview](screenshots/interview.png)
+
+---
+
+### AI Agents
+
+![Agents](screenshots/agents.png)
+
 > An autonomous AI-powered career assistant that helps students prepare for placements through personalized roadmaps, project generation, and adaptive mock interviews.
 
 ## 👥 Team
 
 **Team Vibe**
+
+Neeraj Gahlout
+Aryan Singh Thapa
 
 Developed for the Trinity College Engineering Hackathon.
 
